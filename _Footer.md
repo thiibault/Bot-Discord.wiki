@@ -1,1 +1,1 @@
-![](https://uploads.toptal.io/blog/image/129758/toptal-blog-image-1558423254145-215de358d6f1bdc2ded56e97024b939a.png)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.toptal.com%2Ftypescript%2Fdependency-injection-discord-bot-tutorial&psig=AOvVaw01XPV-l8UQbr0_CeVdCBnL&ust=1615977190975000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKDMnanOtO8CFQAAAAAdAAAAABAJ)
