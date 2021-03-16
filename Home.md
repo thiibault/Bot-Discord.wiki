@@ -1,5 +1,8 @@
 # Resources:
 
+### discord.js module
+https://github.com/discordjs/discord.js
+
 ### create a bot in typescript
 https://dev.to/owen/create-your-discord-bot-by-using-typescript-and-decorators-2mel
 https://www.toptal.com/typescript/dependency-injection-discord-bot-tutorial
