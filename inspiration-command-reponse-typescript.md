@@ -1,1 +1,0 @@
-https://github.com/OwenCalvin/discord.ts/blob/master/starter-projects/simple-bot/SimpleBot/src/AllInOne.ts
