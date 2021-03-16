@@ -2,6 +2,7 @@
 
 ### create a bot in typescript
 https://dev.to/owen/create-your-discord-bot-by-using-typescript-and-decorators-2mel
+https://www.toptal.com/typescript/dependency-injection-discord-bot-tutorial
 
 ### test mocha
 https://www.digitalocean.com/community/tutorials/how-to-test-a-node-js-module-with-mocha-and-assert-fr
