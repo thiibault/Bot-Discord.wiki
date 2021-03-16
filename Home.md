@@ -5,6 +5,7 @@ https://github.com/discordjs/discord.js
 
 ### architecture:
 https://www.digitalocean.com/community/tutorials/how-to-build-a-discord-bot-with-node-js-fr
+
 https://github.com/tjhillard/discord-bot-ts
 
 ### create a bot in typescript
