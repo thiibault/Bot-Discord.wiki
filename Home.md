@@ -28,3 +28,7 @@ https://www.digitalocean.com/community/tutorials/how-to-test-a-node-js-module-wi
 ### inspiration command bot discord avec typescript
 
 https://github.com/OwenCalvin/discord.ts/blob/master/starter-projects/simple-bot/SimpleBot/src/AllInOne.ts
+
+### Tuto discord with typescript and test
+
+https://www.toptal.com/typescript/dependency-injection-discord-bot-tutorial
