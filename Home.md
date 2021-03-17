@@ -32,3 +32,7 @@ https://github.com/OwenCalvin/discord.ts/blob/master/starter-projects/simple-bot
 ### Tuto discord with typescript and test
 
 https://www.toptal.com/typescript/dependency-injection-discord-bot-tutorial
+
+### Module node for monitoring
+
+https://www.npmjs.com/package/log4js
