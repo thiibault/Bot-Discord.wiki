@@ -48,3 +48,4 @@ https://www.youtube.com/watch?v=mKaPiR8ONbc
 ### install npm
 
 https://stackoverflow.com/questions/44095985/why-only-outdated-version-of-npm-is-available-on-debian-ubuntu
+https://github.com/nodesource/distributions/blob/master/README.md
