@@ -35,4 +35,12 @@ https://www.toptal.com/typescript/dependency-injection-discord-bot-tutorial
 
 ### Module node for monitoring
 
-https://www.npmjs.com/package/log4js
+https://tslog.js.org
+
+### vidéos sur les bases de typescript
+
+https://www.youtube.com/watch?v=lBofFmQ0xJU&list=PLuWyq_EO5_AIxwo7mMdhbGQHp4uXse17T
+
+### vidéo sur mocha
+
+https://www.youtube.com/watch?v=mKaPiR8ONbc
