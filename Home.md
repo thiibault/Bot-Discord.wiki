@@ -54,7 +54,6 @@ https://github.com/nodesource/distributions/blob/master/README.md
 - inversifyjs : 
  - https://easyteam.fr/typescript-dependency-injection-configuration-dinversifyjs-ioc-pour-un-projet-typescript/
  - https://www.codeheroes.fr/2017/10/10/node-js-linversion-de-controle-ioc-et-linjection-de-dependances-di/
-- de l'injection de dépendance
 - COI (controle of inversion)
 - IOD (injection de dépendance)
 
