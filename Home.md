@@ -49,3 +49,11 @@ https://www.youtube.com/watch?v=mKaPiR8ONbc
 
 https://stackoverflow.com/questions/44095985/why-only-outdated-version-of-npm-is-available-on-debian-ubuntu
 https://github.com/nodesource/distributions/blob/master/README.md
+
+### dépendance dans le projet 
+- inversifyjs : 
+ - https://easyteam.fr/typescript-dependency-injection-configuration-dinversifyjs-ioc-pour-un-projet-typescript/
+ - https://www.codeheroes.fr/2017/10/10/node-js-linversion-de-controle-ioc-et-linjection-de-dependances-di/
+- de l'injection de dépendance
+- COI (controle of inversion)
+- IOD (injection de dépendance)
