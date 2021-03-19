@@ -57,3 +57,6 @@ https://github.com/nodesource/distributions/blob/master/README.md
 - de l'injection de dépendance
 - COI (controle of inversion)
 - IOD (injection de dépendance)
+
+### Deploiement git hub action
+ - https://www.youtube.com/watch?v=mpSeDeAU4Cw
